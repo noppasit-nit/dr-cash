@@ -1,0 +1,35 @@
+{
+  "updated": "2026-11-30",
+  "holdings": [
+    {
+      "symbol": "TISCO",
+      "aka": [],
+      "name": "TISCO Financial Group",
+      "market": "SET",
+      "what_it_is": "TISCO Financial Group, listed on the SET (Thailand’s stock exchange)",
+      "sector": "Thai banking / financials (consumer and auto lending, wealth management)",
+      "also_follow": ["Thai bank rules", "Bank of Thailand policy rate"]
+    },
+    {
+      "symbol": "KO80X",
+      "aka": ["KO80"],
+      "name": "Coca-Cola DR (Krungthai Bank)",
+      "market": "SET",
+      "underlying": "The Coca-Cola Company (NYSE: KO)",
+      "what_it_is": "Krungthai Bank DR on The Coca-Cola Company (NYSE: KO)",
+      "sector": "Non-alcoholic beverages",
+      "also_follow": ["KO", "USD/THB"]
+    },
+    {
+      "symbol": "BRKB80X",
+      "aka": ["BRKB80"],
+      "name": "Berkshire Hathaway B DR (Krungthai Bank)",
+      "market": "SET",
+      "underlying": "Berkshire Hathaway Class B (NYSE: BRK-B)",
+      "what_it_is": "Krungthai Bank DR on Berkshire Hathaway Class B (NYSE: BRK-B)",
+      "sector": "Conglomerate (insurance, BNSF rail, energy/utilities, equity portfolio)",
+      "also_follow": ["BRK-B", "USD/THB"]
+    }
+  ],
+  "watch_only": []
+}

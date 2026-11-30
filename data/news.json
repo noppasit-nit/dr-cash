@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-11-30",
+    "symbol": "BRK-B",
+    "headline": "No material news 23-30 Nov",
+    "summary": "No material news about the business or its main parts was found in this window (23–30 November 2026). Berkshire’s official news page lists nothing after 16 November 2026.",
+    "impact_on_business": "No material news about the business or its main parts was found in this window (23–30 November 2026). News is included only if it could change how the business works or what defends it, not because the daily price moved.",
+    "topic": "none",
+    "source_name": "Berkshire Hathaway",
+    "url": "https://www.berkshirehathaway.com/news/2026news.html"
+  },
+  {
+    "date": "2026-11-29",
+    "symbol": "TISCO",
+    "headline": "JUMP+ Investor Day: 3-yr ROE 15-17% aim, high dividends, prep for virtual banks",
+    "summary": "At JUMP+ Investor Day, CEO Sakchai Peechapat set a three-year aim to keep return on equity (profit relative to shareholders’ capital) at 15–17% and to support high dividends, while preparing for three virtual banks and using AI inside the firm.",
+    "impact_on_business": "TISCO’s full-year 2026 results, listed as January 2027 with the date still to be announced, will be an early check on whether earnings, loan quality and returns fit the 15–17% return-on-equity plan. The 2025 annual report already flagged that new virtual banks (branchless digital banks) are expected to intensify competition.",
+    "topic": "earnings",
+    "source_name": "Kaohoon",
+    "url": "https://www.kaohoon.com/news/885372"
+  },
+  {
+    "date": "2026-11-23",
+    "symbol": "KO",
+    "headline": "David Elkins named CFO from 2 Apr 2027; Murphy stays president, retires later 2027",
+    "summary": "Coca-Cola named David Elkins, currently chief financial officer of Bristol Myers Squibb, as incoming CFO (the executive who oversees the company’s finances) from 2 April 2027, succeeding John Murphy, who stays as president and intends to retire later in 2027.",
+    "impact_on_business": "This is a test of continuity in financial stewardship, not a change to the drinks brands themselves.",
+    "topic": "management",
+    "source_name": "The Coca-Cola Company IR",
+    "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer"
+  },
+  {
+    "date": "2026-11-23",
+    "symbol": "KO",
+    "headline": "EU opens antitrust probe into bottler CCEP over cross-border sales limits",
+    "summary": "The European Commission opened a formal antitrust investigation (a competition-law inquiry, not a finding of wrongdoing) into Coca-Cola Europacific Partners, a major European bottler of Coca-Cola brands, over possible limits on cross-border sales to shops.",
+    "impact_on_business": "What defends the business is mainly the trademarks (the brand names and formulas the company’s annual filing calls essential) and this global bottling and distribution system. The European Commission opened a formal antitrust investigation (a competition-law inquiry, not a finding of wrongdoing) into Coca-Cola Europacific Partners, a major European bottler of Coca-Cola brands, over possible limits on cross-border sales to shops.",
+    "topic": "competition",
+    "source_name": "European Commission",
+    "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2530/IP_26_2530_EN.pdf"
+  }
+]

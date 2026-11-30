@@ -1,0 +1,56 @@
+[
+  {
+    "symbol": "TISCO",
+    "heading": "TISCO",
+    "name": "TISCO Financial Group",
+    "business_model": [
+      "TISCO Financial Group is a holding company. Its main operating company, TISCO Bank, is a Thai commercial bank that is relatively small in the overall system: at the end of 2025 it ranked eleventh among domestically registered banks, with about 1.2% of assets, 1.3% of deposits and 1.6% of net loans.",
+      "It makes money mainly by lending and earning the gap between interest received from borrowers and interest paid on deposits and other funding. That gap, called net interest income, was 68.7% of operating income in 2025. The rest is mostly fees from banking, capital markets and other services. Retail banking is centered on consumer and small-business loans, especially hire-purchase car loans (the lender holds the vehicle until the loan is paid) and auto-title loans under the Somwang brand (loans secured by a vehicle registration book). It also does corporate lending, bancassurance (selling insurance at the bank), and wealth and asset management, including a leading provident-fund business (workplace retirement savings) with a 20.5% market share at the end of 2025, the top ranking in that industry."
+    ],
+    "moat": "TISCO also stresses responsible lending and keeping loan quality in check, because weak loans can erase the interest spread.",
+    "competitors": "It competes with Thailand’s other commercial banks, which are much larger in overall size, and with other lenders and wealth managers. In wealth, local banks have been building similar services, so competition has intensified. The 2025 annual report already flagged that new virtual banks (branchless digital banks) are expected to intensify competition.",
+    "how_it_competes": "In hire-purchase it works through car-brand and dealer relationships and says it focuses on borrowers who can repay.",
+    "sources": [
+      {
+        "label": "TISCO Annual Registration Statement and Annual Report 2025 (Form 56-1 One Report)",
+        "url": "https://www.tisco.co.th/wp-content/uploads/2025-group-annual-report-en.pdf"
+      }
+    ]
+  },
+  {
+    "symbol": "KO80X",
+    "heading": "KO80X / Coca-Cola",
+    "name": "Krungthai Bank DR on The Coca-Cola Company (NYSE: KO)",
+    "note": "These facts apply to the underlying US company that KO80X tracks.",
+    "business_model": [
+      "The Coca-Cola Company runs two lines of business. In concentrate operations, it sells beverage concentrates (the flavor bases) and syrups to authorized bottling partners. Those bottlers add water and sweeteners, package the drinks in branded cans and bottles, and sell them to retailers. In finished product operations, Coca-Cola itself sells finished drinks; those sales are usually larger in revenue but earn a thinner margin than concentrate sales. Bottlers are independent companies, not agents of Coca-Cola, and typically must buy their concentrates from Coca-Cola or its authorized suppliers, often for an exclusive territory."
+    ],
+    "moat": "What defends the business is mainly the trademarks (the brand names and formulas the company’s annual filing calls essential) and this global bottling and distribution system.",
+    "competitors": "In many countries the primary competitor is PepsiCo. Other large rivals include Nestlé, Keurig Dr Pepper, Danone, Suntory, Anheuser-Busch InBev, Kirin, Heineken, Diageo and Red Bull, plus regional brands and supermarket private-label drinks.",
+    "how_it_competes": "They compete on price, advertising, promotion, product innovation, packaging and availability.",
+    "sources": [
+      {
+        "label": "The Coca-Cola Company Form 10-K for the year ended 31 December 2025",
+        "url": "https://investors.coca-colacompany.com/filings-reports/annual-filings-10-k/content/0001628280-26-010047/ko-20251231.htm"
+      }
+    ]
+  },
+  {
+    "symbol": "BRKB80X",
+    "heading": "BRKB80X / Berkshire Hathaway",
+    "name": "Krungthai Bank DR on Berkshire Hathaway Class B (NYSE: BRK-B)",
+    "note": "These facts apply to the underlying US company that BRKB80X tracks.",
+    "business_model": [
+      "Berkshire Hathaway is a holding company with many different businesses. The most important are insurance (both primary insurance and reinsurance, which is insurance for other insurers), the BNSF freight railroad, and a group of utility and energy businesses (Berkshire Hathaway Energy). It also owns manufacturing, services and retailing companies, and a large portfolio of stocks. The businesses are run in a decentralized way. The chief executive officer is responsible for major capital allocation (deciding where the company’s money is invested or spent) and for judging how the operating businesses are doing."
+    ],
+    "moat": "Insurance is special because customers pay premiums up front, while claims are often paid later. The money held in between is called float: policyholder funds that Berkshire can invest. Consolidated float was about $176 billion at the end of 2025, up from about $138 billion at the end of 2020. This mix of insurance float, wholly owned businesses and a stock portfolio is how Berkshire is diversified.",
+    "competitors": "GEICO, a major auto insurer in the group, had about 11.6% of the US private-passenger auto market, the third-largest share, and competes mainly on price and service through direct marketing. BNSF is one of the largest freight railroads in North America; its main rail rival in the western US is Union Pacific, and it also competes with trucks.",
+    "how_it_competes": "GEICO, a major auto insurer in the group, had about 11.6% of the US private-passenger auto market, the third-largest share, and competes mainly on price and service through direct marketing. BNSF is one of the largest freight railroads in North America; its main rail rival in the western US is Union Pacific, and it also competes with trucks.",
+    "sources": [
+      {
+        "label": "Berkshire Hathaway Inc. Form 10-K for the year ended 31 December 2025",
+        "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf"
+      }
+    ]
+  }
+]
