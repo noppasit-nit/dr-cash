@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#1e3d32">
+  <title>dr cash: Watchlist News</title>
+  <meta name="description" content="A Friday-updated briefing on how TISCO, Coca-Cola (via KO80X) and Berkshire Hathaway (via BRKB80X) make money, what protects those businesses, and this week’s news that could change either. Not financial advice.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e3d32'/%3E%3Ctext x='16' y='21' text-anchor='middle' fill='%23f4efe4' font-family='Georgia,serif' font-size='13'%3Edr%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap">
+      <p class="mark">dr cash</p>
+      <h1 id="page-title">Watchlist News</h1>
+      <p id="summary" class="lede"></p>
+      <p id="updated" class="updated"></p>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section id="focus" class="focus" aria-labelledby="focus-heading"></section>
+
+    <section id="watch" class="watch" aria-labelledby="watch-heading"></section>
+
+    <div class="tabs" role="tablist" aria-label="Briefing sections">
+      <button type="button" id="tab-news" role="tab" aria-selected="true" aria-controls="panel-news">News log</button>
+      <button type="button" id="tab-moat" role="tab" aria-selected="false" aria-controls="panel-moat" tabindex="-1">Business &amp; moat</button>
+    </div>
+
+    <div id="panel-news" role="tabpanel" aria-labelledby="tab-news">
+      <form id="filters" class="filters">
+        <label>
+          <span>Stock</span>
+          <select id="filter-stock" name="stock">
+            <option value="">All stocks</option>
+          </select>
+        </label>
+        <label>
+          <span>From</span>
+          <input id="filter-from" name="from" type="date">
+        </label>
+        <label>
+          <span>To</span>
+          <input id="filter-to" name="to" type="date">
+        </label>
+        <label>
+          <span>Topic</span>
+          <select id="filter-topic" name="topic">
+            <option value="">All topics</option>
+          </select>
+        </label>
+        <label class="filter-search">
+          <span>Search</span>
+          <input id="filter-q" name="q" type="search" placeholder="Headline, summary, source" autocomplete="off">
+        </label>
+        <button type="reset" class="reset">Reset</button>
+      </form>
+      <p id="news-count" class="count" aria-live="polite"></p>
+      <div id="news-list" class="stack"></div>
+    </div>
+
+    <div id="panel-moat" role="tabpanel" aria-labelledby="tab-moat" hidden>
+      <div id="company-list" class="stack"></div>
+    </div>
+
+    <p id="load-error" class="error" role="alert" hidden></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-line">Not financial advice. Facts only; decisions are yours.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This briefing loads from the JSON files in data/. Enable JavaScript, and open the site over a local web server rather than as a file.</p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
