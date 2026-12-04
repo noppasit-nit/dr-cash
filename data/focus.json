@@ -2,33 +2,29 @@
   "intro": "Three long-term business signals to watch, not short-term price moves.",
   "items": [
     {
-      "text": "TISCO’s full-year 2026 results, listed as January 2027 with the date still to be announced, on the company’s investor-relations calendar. This will be an early check on whether earnings, loan quality and returns fit the 15–17% return-on-equity plan.",
+      "text": "TISCO full-year 2026 results (January 2027, date TBA): check earnings, loan quality and returns against the 15-17% ROE plan.",
       "links": [
         {
-          "label": "Investor-relations calendar",
+          "label": "https://www.tisco.co.th/en/investorrelations",
           "url": "https://www.tisco.co.th/en/investorrelations"
         }
       ]
     },
     {
-      "text": "The Bank of Thailand’s policy-rate decision on 23 December 2026. The policy rate (the central bank’s benchmark interest rate) has been 1.00% since 28 October 2026. A change would feed into TISCO’s lending yields and funding costs over time.",
+      "text": "Bank of Thailand policy-rate decision on 23 Dec 2026 (rate 1.00% since 28 Oct 2026).",
       "links": [
         {
-          "label": "Meeting schedule",
+          "label": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html",
           "url": "https://www.bot.or.th/en/our-roles/monetary-policy/mpc-meeting.html"
-        },
-        {
-          "label": "Last decision",
-          "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261028-5FWvBPSf.html"
         }
       ]
     },
     {
-      "text": "Coca-Cola’s finance leadership handover. David Elkins becomes chief financial officer on 2 April 2027; John Murphy remains president and will later set a 2027 retirement date. This is a test of continuity in financial stewardship, not a change to the drinks brands themselves.",
+      "text": "How Greg Abel uses Berkshire's ~$356.9B cash pile now that Buffett has died.",
       "links": [
         {
-          "label": "The Coca-Cola Company IR",
-          "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer"
+          "label": "https://www.investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666",
+          "url": "https://www.investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666"
         }
       ]
     }

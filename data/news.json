@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-02",
+    "symbol": "BRK-B",
+    "headline": "Reuters: Greg Abel on his own; focus on use of ~$356.9B cash",
+    "summary": "Reuters says CEO Greg Abel now leads without Buffett. Berkshire recently held about $356.9 billion of cash, mostly US Treasuries, and pays no dividend; some analysts want more disclosure.",
+    "impact_on_business": "How Abel deploys the cash (acquisitions, buybacks or waiting) is the key long-term test of Berkshire's capital-allocation model.",
+    "topic": "management",
+    "source_name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666"
+  },
+  {
+    "date": "2026-12-02",
+    "symbol": "KO",
+    "headline": "Regal cinemas switch from PepsiCo to Coca-Cola from Jan 2027",
+    "summary": "Regal Global Entertainment (7,600+ screens, nine countries, incl. Cineworld) makes Coca-Cola its primary beverage supplier after its PepsiCo deal ends 31 Dec 2026; follows KFC's switch in October.",
+    "impact_on_business": "Shows Coca-Cola's brand and distribution system winning share from PepsiCo in away-from-home channels.",
+    "topic": "competition",
+    "source_name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/cocacola-wins-deal-with-cinema-owner-regal-in-pepsico-setback-5062249"
+  },
+  {
+    "date": "2026-12-01",
+    "symbol": "BRK-B",
+    "headline": "Warren Buffett, chairman emeritus, dies at 96",
+    "summary": "Berkshire announced Warren Buffett died on 1 December 2026 at age 96. He had already handed the CEO role to Greg Abel and the chairman role to Howard Buffett.",
+    "impact_on_business": "The business model is unchanged, but capital allocation (where Berkshire's money goes) now rests with Greg Abel without Buffett as a sounding board.",
+    "topic": "management",
+    "source_name": "Berkshire Hathaway",
+    "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+  },
+  {
+    "date": "2026-12-01",
+    "symbol": "BRK-B",
+    "headline": "California sues Berkshire units Pilot and Tartan Oil over alleged 2023 gas price manipulation",
+    "summary": "California's DFPI sued Pilot Travel Centers, its trading arm Tartan Oil and key executives, alleging wholesale gasoline price manipulation in September 2023.",
+    "impact_on_business": "Legal and reputation risk for one unit; it does not change the core insurance, rail or energy businesses.",
+    "topic": "regulation",
+    "source_name": "Office of the Governor of California",
+    "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/"
+  },
+  {
     "date": "2026-11-30",
     "symbol": "BRK-B",
     "headline": "No material news 23-30 Nov",
@@ -18,6 +58,16 @@
     "topic": "earnings",
     "source_name": "Kaohoon",
     "url": "https://www.kaohoon.com/news/885372"
+  },
+  {
+    "date": "2026-11-27",
+    "symbol": "KO",
+    "headline": "Coca-Cola closes sale of 75% of Coca-Cola Beverages Africa to Coca-Cola HBC",
+    "summary": "Coca-Cola closed the sale of a controlling 75% stake in Coca-Cola Beverages Africa to bottler Coca-Cola HBC.",
+    "impact_on_business": "Refranchising moves Coca-Cola further toward the higher-margin, asset-light concentrate model.",
+    "topic": "M&A",
+    "source_name": "The Coca-Cola Company IR",
+    "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag"
   },
   {
     "date": "2026-11-23",
