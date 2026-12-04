@@ -41,15 +41,20 @@
     "name": "Krungthai Bank DR on Berkshire Hathaway Class B (NYSE: BRK-B)",
     "note": "These facts apply to the underlying US company that BRKB80X tracks.",
     "business_model": [
-      "Berkshire Hathaway is a holding company with many different businesses. The most important are insurance (both primary insurance and reinsurance, which is insurance for other insurers), the BNSF freight railroad, and a group of utility and energy businesses (Berkshire Hathaway Energy). It also owns manufacturing, services and retailing companies, and a large portfolio of stocks. The businesses are run in a decentralized way. The chief executive officer is responsible for major capital allocation (deciding where the company’s money is invested or spent) and for judging how the operating businesses are doing."
+      "Berkshire Hathaway is a holding company with many different businesses. The most important are insurance (both primary insurance and reinsurance, which is insurance for other insurers), the BNSF freight railroad, and a group of utility and energy businesses (Berkshire Hathaway Energy). It also owns manufacturing, services and retailing companies, and a large portfolio of stocks. The businesses are run in a decentralized way. The chief executive officer is responsible for major capital allocation (deciding where the company’s money is invested or spent) and for judging how the operating businesses are doing.",
+      "Greg Abel has been CEO for ~11 months and holds capital allocation. Buffett stepped down as chairman in Sept 2026 and died 1 Dec 2026. The business model is unchanged."
     ],
-    "moat": "Insurance is special because customers pay premiums up front, while claims are often paid later. The money held in between is called float: policyholder funds that Berkshire can invest. Consolidated float was about $176 billion at the end of 2025, up from about $138 billion at the end of 2020. This mix of insurance float, wholly owned businesses and a stock portfolio is how Berkshire is diversified.",
+    "moat": "Insurance is special because customers pay premiums up front, while claims are often paid later. The money held in between is called float: policyholder funds that Berkshire can invest. Consolidated float was about $176 billion at the end of 2025, up from about $138 billion at the end of 2020. This mix of insurance float, wholly owned businesses and a stock portfolio is how Berkshire is diversified. Greg Abel has been CEO for ~11 months and holds capital allocation. Buffett stepped down as chairman in Sept 2026 and died 1 Dec 2026. The business model is unchanged.",
     "competitors": "GEICO, a major auto insurer in the group, had about 11.6% of the US private-passenger auto market, the third-largest share, and competes mainly on price and service through direct marketing. BNSF is one of the largest freight railroads in North America; its main rail rival in the western US is Union Pacific, and it also competes with trucks.",
     "how_it_competes": "GEICO, a major auto insurer in the group, had about 11.6% of the US private-passenger auto market, the third-largest share, and competes mainly on price and service through direct marketing. BNSF is one of the largest freight railroads in North America; its main rail rival in the western US is Union Pacific, and it also competes with trucks.",
     "sources": [
       {
         "label": "Berkshire Hathaway Inc. Form 10-K for the year ended 31 December 2025",
         "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf"
+      },
+      {
+        "label": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666"
       }
     ]
   }
